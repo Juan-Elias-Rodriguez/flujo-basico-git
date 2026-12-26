@@ -10,3 +10,8 @@ Práctica del flujo working directory, staging, commit y push.
 ## Requisitos
 
 Node.js para ejecutar la simulacion (opcional). Git para el flujo real.
+
+## Estructura
+
+- `simulacion-git.js`: simula el flujo working directory, staging, commit y push.
+- `entrada-remoto-vacio.txt` y `entrada-remoto-con-archivos.txt`: entradas de ejemplo.

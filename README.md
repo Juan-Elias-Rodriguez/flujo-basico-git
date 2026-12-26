@@ -1,6 +1,6 @@
-# Flujo basico de Git
+# Flujo básico de Git
 
-Practica del flujo working directory, staging, commit y push.
+Práctica del flujo working directory, staging, commit y push.
 
 ## Como se usa
 
